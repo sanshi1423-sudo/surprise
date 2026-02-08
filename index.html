@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine? 💕</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container">
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Quiz Section -->
+      <div class="quiz-card" id="quizSection">
+        <!-- Header -->
+        <div class="header">
+          <h1 class="title">💕 Hello Cutie! 💕</h1>
+          <div class="sparkle">✨</div>
+        </div>
+
+        <!-- Quiz Message -->
+        <div class="message-container">
+          <h2 class="quiz-question">
+            Before we continue, let's test how well you know us! 😊
+          </h2>
+          <p class="quiz-subtitle">
+            Answer these questions to unlock something special... 🎁
+          </p>
+        </div>
+
+        <!-- Question 1 -->
+        <div class="question-container" id="question1">
+          <h3 class="question-text">Where did we first meet? 💫</h3>
+          <div class="quiz-options">
+            <button class="quiz-btn" onclick="checkAnswer(1, 'coffee shop')">
+              Coffee Shop ☕
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(1, 'college')">
+              College 🎓
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(1, 'trip')">
+              Trip 🌍
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(1, 'online')">
+              Online 💻
+            </button>
+          </div>
+        </div>
+
+        <!-- Question 2 (Hidden initially) -->
+        <div class="question-container" id="question2" style="display: none">
+          <h3 class="question-text">What's our special song? 🎵</h3>
+          <div class="quiz-options">
+            <button class="quiz-btn" onclick="checkAnswer(2, 'mera yaar')">
+              Mera Yaar 🎶
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(2, 'aaja piya')">
+              Aaja Piya Tohe Pyar Doon 💭
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(2, 'tu jaana na')">
+              Tu Jaana Na Piya 💕
+            </button>
+            <button class="quiz-btn" onclick="checkAnswer(2, 'all')">
+              All 🎼
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Success Message -->
+        <div class="quiz-success" id="quizSuccess" style="display: none">
+          <div class="celebration">🎉 Perfect! You know us so well! 🎉</div>
+          <p>Now for the real question... 💕</p>
+          <button class="btn continue-btn" onclick="showValentinePage()">
+            Continue to Surprise! ✨
+          </button>
+        </div>
+      </div>
+
+      <!-- Valentine Card (Hidden initially) -->
+      <div class="valentine-card" id="valentineSection" style="display: none">
+        <!-- Header -->
+        <div class="header">
+          <h1 class="title">💕 To My Cutie 💕</h1>
+          <div class="sparkle">✨</div>
+        </div>
+
+        <!-- Main Message -->
+        <div class="message-container">
+          <h2 class="main-question">Will You Be My Valentine?</h2>
+          <div class="love-message">
+            <p>Every moment with you feels like magic ✨</p>
+            <p>Your smile lights up my world 🌟</p>
+            <p>You make my heart skip a beat 💓</p>
+          </div>
+        </div>
+
+        <!-- Interactive Buttons -->
+        <div class="buttons-container">
+          <button class="btn yes-btn" onclick="handleYes()">Yes! 💕</button>
+          <button class="btn no-btn" onclick="handleNo()" id="noBtn">
+            Maybe Later 🤔
+          </button>
+        </div>
+
+        <!-- Hidden Success Message -->
+        <div class="success-message" id="successMessage">
+          <div class="celebration">🎉 YAY! 🎉</div>
+          <p>You've made me the happiest person alive! 💕</p>
+          <p>This Valentine's Day is going to be perfect! 🌹</p>
+          <div class="heart-explosion">
+            <span class="explosion-heart">💖</span>
+            <span class="explosion-heart">💕</span>
+            <span class="explosion-heart">💗</span>
+            <span class="explosion-heart">💖</span>
+            <span class="explosion-heart">💕</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>Made with 💕 just for you</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
